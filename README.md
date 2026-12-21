@@ -33,15 +33,20 @@
 - Windows 10 / 11(.NET Framework 4.8)
 - Claude の有料プラン(Pro・Max など)と Claude Code
 - ChatGPT のアカウント(Plus 以上を推奨)と Codex CLI
-- Node.js(Claude Code・Codex CLI のインストールに使います)
 - Git(実装の差分の確認・コミットに使います)
 - GitHub のアカウントは **必須ではありません**
 
-申し込みからインストール、日々の使い方まで、画面のコピー入りで **[使い方.pdf](使い方.pdf)**(zip にも同梱、アプリの[ヘルプ]→[使い方]でも開けます)に記載しています。
+Claude Code・Codex CLI・Git は、IPC AI Meet の画面から自動でインストールできます(コマンドの入力は不要です)。
+
+申し込みからインストール、日々の使い方まで、画面のコピー入りで **[使い方.pdf](使い方.pdf)**(アプリの[ヘルプ]→[使い方]でも開けます)に記載しています。
 
 ## ダウンロード
 
-[Releases](../../releases/latest) から `ipc-ai-meet-x.y.z.zip` をダウンロードして展開し、`IpcAiMeet.exe` を起動してください。
+1. [Releases](../../releases/latest) から **`IpcAiMeet.exe`** をダウンロードします。
+2. ダウンロードした `IpcAiMeet.exe` をダブルクリックします(「Windows によって PC が保護されました」と表示された場合は「詳細情報」→[実行])。
+3. 利用規約に同意し、[はい]を押すとインストールが完了します。デスクトップに「IPC AI Meet」のショートカットができます。
+
+コマンドの入力や管理者の権限は不要です。`ipc-ai-meet-x.y.z.zip` はアプリの自動更新用です。
 
 ## ご注意
 
